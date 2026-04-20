@@ -1,0 +1,151 @@
+[
+    {
+        "id": "79167b7156d376fc",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b6831f4961d217bf",
+        "type": "http in",
+        "z": "79167b7156d376fc",
+        "name": "Http in",
+        "url": "/api/sensor/:id",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 250,
+        "y": 160,
+        "wires": [
+            [
+                "c0510f7d2cb64186",
+                "bc41b8945d4503fc"
+            ]
+        ]
+    },
+    {
+        "id": "bc41b8945d4503fc",
+        "type": "http response",
+        "z": "79167b7156d376fc",
+        "name": "Response",
+        "statusCode": "200",
+        "headers": {},
+        "x": 480,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "c0510f7d2cb64186",
+        "type": "debug",
+        "z": "79167b7156d376fc",
+        "name": "debug3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 420,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "57640bf12e4c1cde",
+        "type": "http in",
+        "z": "79167b7156d376fc",
+        "name": "Http in 2",
+        "url": "/api/telemetry",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 240,
+        "y": 420,
+        "wires": [
+            [
+                "e7cd1400190e0c74",
+                "df155e369cd85d58"
+            ]
+        ]
+    },
+    {
+        "id": "df155e369cd85d58",
+        "type": "http response",
+        "z": "79167b7156d376fc",
+        "name": "response 2",
+        "statusCode": "200",
+        "headers": {},
+        "x": 490,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "e7cd1400190e0c74",
+        "type": "debug",
+        "z": "79167b7156d376fc",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "21e60964cb09013f",
+        "type": "http in",
+        "z": "79167b7156d376fc",
+        "name": "http in",
+        "url": "/api/secure-data",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 830,
+        "y": 280,
+        "wires": [
+            [
+                "c1c937fffd1cb0d9",
+                "00bcd0cf24ebd16b"
+            ]
+        ]
+    },
+    {
+        "id": "00bcd0cf24ebd16b",
+        "type": "http response",
+        "z": "79167b7156d376fc",
+        "name": "response",
+        "statusCode": "200",
+        "headers": {},
+        "x": 1020,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "c1c937fffd1cb0d9",
+        "type": "debug",
+        "z": "79167b7156d376fc",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 380,
+        "wires": []
+    }
+]
